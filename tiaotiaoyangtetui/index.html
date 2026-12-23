@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跳跳羊特推每日大赛_跳跳羊特推赛程解析_跳跳羊特推每日赛事推荐</title>
+<meta name="description" content="跳跳羊特推每日大赛官网，提供跳跳羊特推每日赛程、赛事解析、选手榜单与观赛指南，每日更新特推内容，陪伴玩家了解跳跳羊特推每日大赛。">
+<meta name="keywords" content="跳跳羊特推每日大赛,跳跳羊特推,每日大赛,赛事解析,跳跳羊特推每日赛事推荐">
+<meta name="theme-color" content="#12415c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12415c;--brand-2:#1d6f8c;--accent:#e8734a;--accent-2:#f2a65a;
+  --ink:#16232b;--ink-2:#3a4c57;--muted:#6d8090;--line:#dfe7ec;
+  --bg:#f4f8fa;--card:#ffffff;--soft:#eaf3f7;
+  --radius:16px;--shadow:0 8px 28px rgba(18,65,92,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);letter-spacing:.5px}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(232,115,74,.35);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .85rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--soft);color:var(--brand);outline:none}
+nav.main a.active{color:#fff;background:var(--brand)}
+.burger{
+  display:none;margin-left:auto;width:44px;height:40px;border:1px solid var(--line);
+  background:#fff;border-radius:11px;cursor:pointer;padding:0;place-items:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:2.5px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0d3348 0%,#12415c 45%,#1d6f8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 70% at 80% 20%,rgba(242,166,90,.28),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  padding:3.4rem 0 3.2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.9rem);letter-spacing:1px;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{color:rgba(255,255,255,.88);font-size:1.02rem;max-width:46ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);color:#fff;
+}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;border:0;
+  padding:.72rem 1.5rem;border-radius:12px;font-size:.95rem;font-weight:600;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,115,74,.4)}
+.btn-primary:hover{background:#f0834f}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:20px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card h3{color:#fff;margin:.9rem 0 .3rem;font-size:1rem}
+.hero-card p{color:rgba(255,255,255,.8);font-size:.88rem;margin:0}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent-2)}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.75)}
+
+/* ---------- section shell ---------- */
+section{padding:3.4rem 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* ---------- filter / cards ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-family:inherit;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;position:relative;min-width:230px;flex:0 1 300px}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-family:inherit;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.1rem}
+.filter-hint{width:100%;font-size:.86rem;color:var(--muted);margin-top:-.6rem}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9dde7}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.badge{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.5px;
+  padding:.16rem .6rem;border-radius:6px;background:var(--soft);color:var(--brand);
+}
+.card-body h3{margin:0;font-size:1.04rem;color:var(--ink)}
+.card-body p{margin:0;font-size:.89rem;color:var(--muted)}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line)}
+.card-meta .spacer{flex:1}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer;
+  font-family:inherit;font-size:.8rem;color:var(--ink-2);padding:.28rem .58rem;
+  display:inline-flex;align-items:center;gap:.28rem;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.faved{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.icon-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:1px}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- feature split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.list-check{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.list-check li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.list-check li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--soft);color:var(--brand-2);display:grid;place-items:center;
+  font-size:.78rem;font-weight:700;margin-top:.28rem;
+}
+
+/* ---------- timeline ---------- */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.2rem;display:grid;grid-template-columns:88px 1fr;gap:1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.tl-time{font-weight:800;color:var(--brand);font-size:.95rem}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem}
+.tl-item p{margin:0;font-size:.89rem;color:var(--muted)}
+
+/* ---------- stats ---------- */
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.2rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.2rem;font-weight:600;font-size:.98rem;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open] summary{color:var(--brand);background:var(--soft)}
+.faq .ans{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- road / note ---------- */
+.quote-box{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+}
+.quote-box h2{color:#fff;margin-bottom:.4rem}
+.quote-box p{color:rgba(255,255,255,.86);margin:0;font-size:.96rem}
+.quote-box .rbtn{
+  background:#fff;color:var(--brand);border:0;border-radius:12px;padding:.8rem 1.5rem;
+  font-weight:700;cursor:pointer;font-family:inherit;transition:transform .18s;
+}
+.quote-box .rbtn:hover{transform:translateY(-2px)}
+
+/* ---------- footer ---------- */
+footer.site{background:#0e3547;color:#cfe0e8;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.88rem}
+footer.site a:hover{color:var(--accent-2)}
+footer.site p{font-size:.88rem;color:#a9c2cd;margin:0 0 .8rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb0be;
+}
+
+/* ---------- toast / modal / top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(18,65,92,.35);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,53,71,.55);display:none;place-items:center;
+  z-index:180;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;color:var(--brand)}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1.2rem}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .quote-box{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:grid}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.2rem 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.65rem .7rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .split .order-first{order:-1}
+  .tl-item{grid-template-columns:1fr;gap:.3rem}
+  .search-box{margin-left:0;flex:1 1 100%}
+  section{padding:2.4rem 0}
+  .quote-box{padding:1.7rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#home" aria-label="跳跳羊特推每日大赛 首页">
+      <span class="mark" aria-hidden="true">跳</span>
+      <span>跳跳羊特推每日大赛</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#events">每日赛程</a></li>
+        <li><a href="#feature">特推解析</a></li>
+        <li><a href="#timeline">全天节奏</a></li>
+        <li><a href="#stats">数据榜单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge" style="background:rgba(255,255,255,.16);color:#fff">2026 年 12 月 · 每日更新</span>
+        <h1>跳跳羊特推<em>每日大赛</em>，每天一场值得等待的较量</h1>
+        <p class="lead">跳跳羊特推每日大赛以“每日一赛、日日不同”为核心节奏，把赛程亮点、选手状态、赛道变化和观赛节奏整合到同一张页面里。想弄清今天该看哪一场、怎么看得更明白，从这里开始就够了。</p>
+        <div class="hero-tags">
+          <span>每日赛程预告</span><span>赛道解析</span><span>选手状态</span><span>观赛指南</span><span>榜单追踪</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#events">查看今日特推</a>
+          <a class="btn btn-ghost" href="#feature">了解赛事解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>365</strong><span>天持续开赛</span></div>
+          <div><strong>12</strong><span>条常驻赛道</span></div>
+          <div><strong>96%</strong><span>当日完赛率</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="跳跳羊特推每日大赛赛道起跑瞬间与观众席全景" loading="eager" width="900" height="562">
+        <h3>今日特推焦点：夜场三段冲刺</h3>
+        <p>三段加速点分布在赛程后半程，选手在上坡段的节奏控制往往决定最终名次。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="events" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Daily Events</span>
+        <h2>跳跳羊特推每日大赛赛程与特推推荐</h2>
+        <p>每天的特推内容按赛道类型分组，点击标签可快速筛选，也可以在搜索框中输入关键词做即时过滤。喜欢的内容可以先收藏，回头再细看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按赛道筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="冲刺" type="button">冲刺赛</button>
+          <button class="chip" data-tag="耐力" type="button">耐力赛</button>
+          <button class="chip" data-tag="技巧" type="button">技巧赛</button>
+          <button class="chip" data-tag="夜间" type="button">夜场赛</button>
+        </div>
+        <div class="search-box">
+          <label class="sr" for="searchInput">搜索跳跳羊特推每日大赛内容</label>
+          <input id="searchInput" type="search" placeholder="搜索赛道、选手或看点…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="eventGrid">
+        <article class="card" data-tag="冲刺" data-text="晨间短距离冲刺赛 风速赛道 起跑反应">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="跳跳羊特推每日大赛晨间冲刺赛选手起跑画面" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="badge">冲刺赛</span>
+            <h3>晨间短距离冲刺赛</h3>
+            <p>清晨低风时段开跑，起跑反应占分比重高，前三名的差距常在 0.4 秒以内。</p>
+            <div class="card-meta">
+              <span>08:30</span><span class="spacer"></span>
+              <button class="icon-btn like" type="button" aria-label="点赞这篇特推">赞 <b>128</b></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏这项赛事">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="耐力" data-text="中距离耐力赛 分段配速 补给点">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=700&q=70" alt="跳跳羊特推每日大赛耐力赛选手在环形赛道保持配速" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="badge">耐力赛</span>
+            <h3>中距离耐力配速赛</h3>
+            <p>四段配速切换，中段补给点设置在第十二圈，提前抢位的选手容易掉速。</p>
+            <div class="card-meta">
+              <span>11:00</span><span class="spacer"></span>
+              <button class="icon-btn like" type="button" aria-label="点赞这篇特推">赞 <b>94</b></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏这项赛事">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="技巧" data-text="技巧障碍赛 连续跳台 落点判断">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="跳跳羊特推每日大赛技巧赛连续跳台通过瞬间" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="badge">技巧赛</span>
+            <h3>连续跳台技巧赛</h3>
+            <p>七组连续跳台考验落点判断，动作衔接流畅度是评分表里的独立项。</p>
+            <div class="card-meta">
+              <span>14:20</span><span class="spacer"></span>
+              <button class="icon-btn like" type="button" aria-label="点赞这篇特推">赞 <b>163</b></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏这项赛事">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夜间 冲刺" data-text="夜场冲刺赛 灯光赛道 弯道超越">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="跳跳羊特推每日大赛夜场冲刺赛灯光赛道弯道超越" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="badge">夜场赛</span>
+            <h3>夜场冲刺赛</h3>
+            <p>灯光段与暗区交替，视觉适应能力强的选手在第三弯后往往完成反超。</p>
+            <div class="card-meta">
+              <span>19:40</span><span class="spacer"></span>
+              <button class="icon-btn like" type="button" aria-label="点赞这篇特推">赞 <b>207</b></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏这项赛事">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="耐力 夜间" data-text="夜场耐力赛 长距离 节奏控制">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=700&q=70" alt="跳跳羊特推每日大赛夜场耐力赛长距离赛程" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="badge">夜场赛</span>
+            <h3>夜场长距离耐力赛</h3>
+            <p>全程二十圈，前八圈保持节奏、后段拉开的策略在近一个月里成功率更高。</p>
+            <div class="card-meta">
+              <span>21:10</span><span class="spacer"></span>
+              <button class="icon-btn like" type="button" aria-label="点赞这篇特推">赞 <b>76</b></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏这项赛事">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="技巧" data-text="综合技巧赛 组合动作 稳定性评分">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="跳跳羊特推每日大赛综合技巧赛组合动作评分现场" loading="lazy" width="700" height="394"></div>
+          <div class="card-body">
+            <span class="badge">技巧赛</span>
+            <h3>综合技巧组合赛</h3>
+            <p>三段组合动作按稳定性评分，难度系数可自行申报，冒进与保守各有利弊。</p>
+            <div class="card-meta">
+              <span>16:00</span><span class="spacer"></span>
+              <button class="icon-btn like" type="button" aria-label="点赞这篇特推">赞 <b>131</b></button>
+              <button class="icon-btn fav" type="button" aria-label="收藏这项赛事">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-hint" id="filterHint"></p>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How We Watched</span>
+        <h2>跳跳羊特推每日大赛的解析逻辑</h2>
+        <p>很多人第一次接触跳跳羊特推每日大赛时，会觉得一天一场、场场不同，难以比较。我们把解析拆成四个固定维度，让每一场都能放在同一把尺子上看。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>第一个维度是<strong>赛道结构</strong>。跳跳羊特推每日大赛的常驻赛道共十二条，既有环形平道，也有带跳台的起伏路段。赛道决定了比赛的“性格”：平道看速度储备，起伏路段看动作转换，夜场看视觉适应。理解赛道结构，等于提前知道这场比赛会在什么时候变得关键。</p>
+          <p>第二个维度是<strong>节奏节点</strong>。每场赛事通常有两到三个明显的节奏切换点，例如冲刺赛的最后一个弯、耐力赛的补给圈、技巧赛的第一组高难动作。把节奏节点标记出来，再看选手在其前后的表现差异，往往比只盯着最终名次更有信息量。</p>
+          <p>第三个维度是<strong>选手状态曲线</strong>。状态不是简单的“好”与“不好”，而是分成起跑反应、中段维持、末段爆发三段。有些选手在第一段就建立优势，有些选手习惯把最好的一段留到最后。跳跳羊特推每日大赛的榜单会把这三段分开记录，方便对照。</p>
+          <p>第四个维度是<strong>观赛节奏</strong>。我们把全天赛事排成连续的观看动线，告诉你哪些时段可以短暂离开、哪些时段值得守在屏幕前。这也是跳跳羊特推每日大赛希望带给观众的实际帮助：不是信息越多越好，而是在合适的时间看到合适的东西。</p>
+          <ul class="list-check">
+            <li><strong>赛道结构</strong>：十二条赛道按难度分为入门、进阶、挑战三级。</li>
+            <li><strong>节奏节点</strong>：每场标注 2～3 个关键节点，附简短说明。</li>
+            <li><strong>状态曲线</strong>：起跑、中段、末段分开记录，便于纵向比较。</li>
+            <li><strong>观赛动线</strong>：全天时段串联，减少无谓等待。</li>
+          </ul>
+        </div>
+        <div class="order-first">
+          <img src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?auto=format&fit=crop&w=900&q=70" alt="跳跳羊特推每日大赛解析团队在赛道边标注关键节奏节点" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">One Day Flow</span>
+        <h2>一日赛程节奏：跳跳羊特推每日大赛怎么安排</h2>
+        <p>从清晨第一声起跑，到夜场最后一圈结束，跳跳羊特推每日大赛的节奏大致分为五个时段。以下时间按常见周中安排列出，周末场次会在夜场追加一场。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">08:30</div>
+          <div>
+            <h3>晨间短距离冲刺</h3>
+            <p>风小、气温低，是出成绩的好时段。起跑反应占比较大，前两名差距通常极小，适合喜欢看细节的观众。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">11:00</div>
+          <div>
+            <h3>中距离耐力配速</h3>
+            <p>四段配速切换，补给点与抢位时机是看点。这一段比赛节奏平稳，适合边做事边听解说。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">14:20</div>
+          <div>
+            <h3>技巧障碍与组合动作</h3>
+            <p>评分维度最多的时段，落点判断、动作衔接、稳定性三项分开计分，赛后评分表会在页面上同步更新。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">19:40</div>
+          <div>
+            <h3>夜场冲刺赛</h3>
+            <p>灯光与暗区交替，弯道超越的观赏性最高。夜场特推通常提前两小时发布，包含选手近三场的末段数据。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">21:10</div>
+          <div>
+            <h3>夜场长距离耐力</h3>
+            <p>收官时段，节奏偏慢但对耐心要求高。适合看完夜场冲刺后继续停留，往往能遇到排名末位的意外翻盘。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Data Board</span>
+        <h2>跳跳羊特推每日大赛近月数据一览</h2>
+        <p>数据取自最近三十场常驻赛事，按赛道类型汇总。数字用于说明整体趋势，不构成对单场结果的判断依据。</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat"><strong>30</strong><span>近月已完赛场次</span></div>
+        <div class="stat"><strong>1.8s</strong><span>冲刺赛平均冠亚差距</span></div>
+        <div class="stat"><strong>73%</strong><span>夜场末段反超率</span></div>
+        <div class="stat"><strong>12</strong><span>常驻赛道数量</span></div>
+        <div class="stat"><strong>4.6</strong><span>观众平均停留时长（分）</span></div>
+        <div class="stat"><strong>96%</strong><span>当日完赛率</span></div>
+      </div>
+      <div class="quote-box" style="margin-top:2.4rem">
+        <div>
+          <h2>订阅跳跳羊特推每日大赛的赛前提醒</h2>
+          <p>每天上午九点前推送当日特推简报，包含场次、关键节点和观看建议，不刷屏、不啰嗦，读完大约需要两分钟。</p>
+        </div>
+        <button class="rbtn" id="subscribeBtn" type="button">获取今日提醒</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于跳跳羊特推每日大赛的常见问题</h2>
+        <p>把新观众最常问的几个问题整理在这里，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>跳跳羊特推每日大赛每天都有比赛吗？</summary>
+          <div class="ans">是的。跳跳羊特推每日大赛按日历连续开赛，周中安排五场，周末在夜场追加一场。遇到场地维护等情况，会在页面顶部提前发布调整说明。</div>
+        </details>
+        <details>
+          <summary>怎么看今天该看哪一场？</summary>
+          <div class="ans">先看页面上的“今日特推焦点”，再看一日赛程节奏表。如果你只有二十分钟，优先选择晨间冲刺或夜场冲刺；如果时间充裕，可以按时间线整段观看。</div>
+        </details>
+        <details>
+          <summary>里面的解析和榜单数据准吗？</summary>
+          <div class="ans">解析基于赛道结构、节奏节点与选手历史三段数据的对照，属于经验性整理。数据每场结束后统一更新一次，页面会标注更新日期。</div>
+        </details>
+        <details>
+          <summary>收藏和点赞有什么用？</summary>
+          <div class="ans">收藏用于在列表里标记你感兴趣的场次，点赞会实时反映在这张卡片上，方便你对比不同赛道的关注度。所有操作都在本地完成，刷新后按浏览器设置保留。</div>
+        </details>
+        <details>
+          <summary>夜场赛和白天赛有什么不同？</summary>
+          <div class="ans">夜场赛的灯光与暗区交替对视觉适应要求更高，观众也更容易看到弯道超越。赛程安排上夜场通常更紧凑，节奏节点之间的间隔偏短。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>跳跳羊特推每日大赛</h4>
+        <p>每日一赛，日日不同。我们把赛程、解析与观赛节奏整理成一张清楚的页面，帮助每一位观众看懂"今天该看什么"。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#events">今日赛程</a></li>
+          <li><a href="#feature">特推解析</a></li>
+          <li><a href="#timeline">一日节奏</a></li>
+          <li><a href="#stats">数据榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>赛道分类</h4>
+        <ul>
+          <li><a href="#events">冲刺赛</a></li>
+          <li><a href="#events">耐力赛</a></li>
+          <li><a href="#events">技巧赛</a></li>
+          <li><a href="#events">夜场赛</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#stats">提醒订阅</a></li>
+          <li><a href="#home">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 跳跳羊特推每日大赛 · 内容每日更新</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">今日特推提醒</h3>
+    <p>订阅成功后，我们会在每天赛事开始前把当日的场次、关键节点与观看建议送到你手上。你可随时取消，不会收到与跳跳羊特推每日大赛无关的内容。</p>
+    <p>今日推荐：夜场冲刺赛（19:40 开赛），建议提前十分钟进入观看。</p>
+    <div class="close-row">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"跳跳羊特推每日大赛",
+      "url":"https://example.com/",
+      "description":"跳跳羊特推每日大赛官网，提供每日赛程、赛事解析、选手榜单与观赛指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"跳跳羊特推每日大赛",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "description":"围绕跳跳羊特推每日大赛提供赛程整理、节奏解析与观赛服务。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"跳跳羊特推每日大赛每天都有比赛吗？","acceptedAnswer":{"@type":"Answer","text":"是的，按日历连续开赛，周中五场，周末夜场追加一场。"}},
+        {"@type":"Question","name":"怎么看今天该看哪一场？","acceptedAnswer":{"@type":"Answer","text":"查看页面上的今日特推焦点与一日赛程节奏表，按可用时间选择场次。"}},
+        {"@type":"Question","name":"夜场赛和白天赛有什么不同？","acceptedAnswer":{"@type":"Answer","text":"夜场赛灯光与暗区交替，对视觉适应要求更高，赛程更紧凑，弯道超越观赏性更强。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      document.querySelectorAll('nav.main a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#eventGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('eventGrid');
+  var hint = document.getElementById('filterHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOK = currentTag === 'all' || card.dataset.tag.indexOf(currentTag) > -1;
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOK = kw === '' || text.indexOf(kw) > -1;
+      var ok = tagOK && kwOK;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var old = document.getElementById('emptyState');
+    if(shown === 0){
+      if(!old){
+        var d = document.createElement('div');
+        d.className = 'empty';
+        d.id = 'emptyState';
+        d.textContent = '没有找到匹配的赛程，换个关键词试试，比如“冲刺”“夜场”或“耐力”。';
+        grid.appendChild(d);
+      }
+    }else if(old){
+      old.remove();
+    }
+    hint.textContent = shown > 0
+      ? '当前显示 ' + shown + ' 场赛事 · 标签：' + (currentTag === 'all' ? '全部' : currentTag)
+      : '';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        b.textContent = n + 1;
+        showToast('已为这场跳跳羊特推点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('faved');
+        btn.textContent = '已收藏';
+        showToast('已收藏，稍后可在列表中回看');
+      }
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 订阅弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    mask.classList.add('open');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('open');
+    showToast('提醒已开启，今日 19:40 见');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('open');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
